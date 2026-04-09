@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Blog
+{% endblock  %}
+
+{% block content %}
+<h1 class="text-center text-white mt-4"> Are you sure you wan to delete this post ?</h1>
+
+<form method="post">
+   {% csrf_token %}
+   <button class="btn btn-danger">Delete</button>
+   <a class="btn btn-success" href="{% url 'blog_list' %}">Cancel</a>
+{% endblock  %}
